@@ -1,4 +1,5 @@
-# Progress tracker
+# Progress tracker 
+![progress tracker](img.png)
 
 ## What it dose 
 it saves my workout perfectly and make me know the days i trained if i forget.
